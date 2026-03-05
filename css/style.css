@@ -1,0 +1,144 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #1E202B;
+}
+.sec1{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(../images/—Pngtree—lightning\ and\ thunder\ over\ the_15862647.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.cards{
+    display: flex;
+    flex-wrap:wrap ;
+    justify-content: space-evenly;
+    position: relative;
+    top: 300px;
+}
+
+.card{
+    background-color: #323544;
+    width: 25%;
+    color: #2D64A0;
+}
+/* Tablets: أقل من 1024px */
+@media (max-width: 1024px) {
+    .card {
+        width: 90%; /* نص أو قريب من النص تقريبًا */
+    }
+}
+
+/* Mobile: أقل من 768px */
+@media (max-width: 768px) {
+    .card {
+        width: 90%;  /* تاخد العرض كله تقريبًا */
+        margin: 10px 0; /* مسافة فوق وتحت */
+    }
+
+}
+#day1{
+    background-color: #2D303D;
+    padding: 6px;
+}
+#temp1{
+    font-weight: bold;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    color: white;
+    text-shadow: 1px 1px 10px #4259bf;
+}
+#name-city{
+    margin: 10px 10px;
+    font-size: 20px;
+    color: white;
+}
+#day2{
+    background-color: #2D303D;
+    padding: 6px;
+
+}
+#temp2{
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 80px;
+    color: white;
+}
+#icon2{
+    margin-left: 138px;
+}
+#day3{
+    background-color: #2D303D;
+    padding: 6px;
+
+}
+#temp3{
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 80px;
+    color: white;
+}
+#icon3{
+    margin-left: 138px;
+}
+/* --------------------------------------------------------------------- */
+
+#city{
+    position: absolute;
+    top: 200px;
+    left: 200px;
+    width: 70%;
+    height: 45px;
+    padding:5px 20px ;
+    font-size: 19px;
+    border-radius: 20px;
+    border: none;
+    background-color: #1E202B;
+    
+}
+#city:focus{
+    border: none;
+    outline: none;
+}
+
+/* Tablets: أقل من 1024px */
+@media (max-width: 1024px) {
+    #city {
+        position: relative; 
+        top: 250px;
+        left: 0;
+        width: 60%;         
+        margin: 0 auto;     
+        display: block;
+        font-size: 18px;
+    }
+}
+
+/* Mobile: أقل من 768px */
+@media (max-width: 768px) {
+    #city {
+        width: 90%;        
+        font-size: 16px;
+        padding: 10px 15px; 
+        top: 250px;
+    }
+}
+
+
+.header{
+    font-size: 40px;
+    position: absolute;
+    top: 70px;
+    left: 7%;
+    color: rgb(205, 200, 200);
+    text-shadow: 1px 1px 25px #4259bf;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
